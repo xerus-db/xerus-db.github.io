@@ -102,7 +102,7 @@
         "name" : "Kunten",
         "file" : [
           "GK Kunten",
-	  "GK Kunten (Sample 2)",
+          "GK Kunten (Sample 2)",
           "GK Kunten (Deep Insert)",
           "GK Kunten (Softears UC Tips)",
           "GK Kunten (Radius Deepmounts)",
@@ -110,7 +110,7 @@
         ],
         "suffix" : [
           "",
-	  "(Sample 2)",
+          "(Sample 2)",
           "(Deep Insert)",
           "(Softears UC Tips)",
           "(Radius Deepmounts)",
@@ -363,6 +363,20 @@
           "(Brown Damper)",
           "(Green Damper)",
           "(Brown Damper + AET 06 Tips)"
+        ]
+      }
+    ]
+  },
+  {
+    "name" : "Sivga",
+    "phones" : [
+      {
+        "name" : "Que",
+        "file" : [
+          "Sivga Que"
+        ],
+        "suffix" : [
+          ""
         ]
       }
     ]
