@@ -274,6 +274,34 @@
           "",
           "(Sample 1)"
         ]
+      },
+      {
+        "name" : "PEX",
+        "file" : [
+          "KZ PEX",
+          "KZ PEX (GM01 DAC Valorant Mode)",
+          "KZ PEX (GM01 DAC Bass Mode)",
+          "KZ PEX (GM01 DAC Hifi Mode)",
+          "KZ PEX (GM01 DAC Game Mode)",
+          "KZ PEX (GM01 DAC Delta Force Mode)",
+          "KZ PEX (GM01 DAC CS Mode)",
+          "KZ PEX (GM01 DAC Custom EQ)",
+          "KZ PEX (Softears UC Tips)",
+          "KZ PEX (Foam Tips)",
+          "KZ PEX (AET07 Tips)"
+        ],
+        "suffix" : [
+          "(GM01 DAC Valorant Mode)",
+          "(GM01 DAC Bass Mode)",
+          "(GM01 DAC Hifi Mode)",
+          "(GM01 DAC Game Mode)",
+          "(GM01 DAC Delta Force Mode)",
+          "(GM01 DAC CS Mode)",
+          "(GM01 DAC Custom EQ)",
+          "(Softears UC Tips)",
+          "(Foam Tips)",
+          "(AET07 Tips)"
+        ]
       }
     ]
   },
